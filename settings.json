@@ -1,5 +1,5 @@
 {
-  "language": "Easy Blitish English that even young teenagers can understand",
+  "language": "English",
   "permissions": {
     "defaultMode": "plan",
     "allow": [
@@ -45,9 +45,5 @@
     ]
   },
   "hooks": {},
-  "autoUpdatesChannel": "stable",
-  "statusLine": {
-    "type": "command",
-    "command": "~/.claude/scripts/statusline.py",
-    "padding": 2
-  }
+  "autoUpdatesChannel": "stable"
+}
